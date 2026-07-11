@@ -3,7 +3,10 @@
   "description": "Base Level Extension",
   "version": "1.0",
   "manifest_version": 3,
-  "permissions": ["alarms", "notifications", "storage"],
+  "permissions": ["alarms", "notifications", "storage", "contextMenus"],
+  "background": {
+    "service_worker": "background.js"
+  },
   "action": {
     "default_popup": "popup.html"
   },
@@ -12,5 +15,10 @@
       "matches": ["https://www.reddit.com/*"],
       "js": ["content.js"]
     }
-  ]
+  ],
+  "icons": {
+    "16": "icon/reddit_logo_16.png",
+    "48": "icon/reddit_logo_48.png",
+    "128": "icon/reddit_logo_128.png"
+  }
 }
